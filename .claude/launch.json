@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "periscope",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "periscope", "start"],
+      "port": 8000
+    }
+  ]
+}
