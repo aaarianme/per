@@ -1,0 +1,66 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node and package managers
+node_modules/
+node/
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+
+# Build and output
+dist/
+build/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Database files
+*.db
+*.db-wal
+*.db-shm
+data/
+
+# Large archives
+*.tar.gz
+*.tar.xz
+*.zip
+*.rar
+*.7z
+
+# Runtime and temp
+.cache/
+.temp/
+tmp/
+temp/
